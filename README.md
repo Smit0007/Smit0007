@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>ʀᴇᴄʀᴜɪᴛᴇʀ ꜱɪɢɴᴀʟ ʙʀɪᴇꜰ · ꜱᴍɪᴛ0007</sub></p>
 <h1>𝐬𝐦𝐢𝐭𝟎𝟎𝟎𝟕</h1>
-<h2>𝐉𝐚𝐯𝐚 / 𝐑𝐀𝐆 / 𝐀𝐈 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫</h2>
+<h2>𝐉𝐚𝐯𝐚 / 𝐀𝐈 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫</h2>
 <p>Building useful software and sharing the work in public.</p>
 <p><strong>● 𝐁𝐮𝐢𝐥𝐝𝐢𝐧𝐠 𝐚𝐧𝐝 𝐬𝐡𝐚𝐫𝐢𝐧𝐠 𝐰𝐨𝐫𝐤 𝐢𝐧 𝐩𝐮𝐛𝐥𝐢𝐜</strong></p>
 
